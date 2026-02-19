@@ -1,6 +1,6 @@
 [submodule "websocket"]
 	path = websocket
-	url = https://github.com/revk/websocket
+	url = https://codeberg.org/RevK/websocket
 [submodule "AXL"]
 	path = AXL
 	url = https://codeberg.org/RevK/AXL
