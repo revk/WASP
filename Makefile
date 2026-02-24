@@ -1,7 +1,7 @@
 all: waspserver wasp
 
 update:
-	git submodule update --remote --merge
+	git submodule update --init --recursive --remote
 
 AXL/axl.o: AXL/axl.c
 	make -C AXL
